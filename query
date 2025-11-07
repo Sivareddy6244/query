@@ -1,1 +1,6 @@
 sum(sre:centralized-logging:bql-logging:bql-logging:sli-metrics:completeness)
+
+
+bql_db_record_per_bql_published_record:rate10m{tenant="bql_prober", env="prod", zone="gsinet"}
+
+{__name__=~".*complete.*"}
